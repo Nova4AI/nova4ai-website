@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" width="1200" height="60" preserveAspectRatio="none">
+  <!-- Sharp diagonal cut. Premium / architectural feel. -->
+  <!-- Top section color fills the triangle; bottom section shows through. -->
+  <polygon points="0,0 1200,0 1200,20 0,60" fill="#0D0D1A"/>
+</svg>

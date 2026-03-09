@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" width="1200" height="60" preserveAspectRatio="none">
+  <!-- Smooth wave divider. Place between sections. Flip vertically for reverse. -->
+  <!-- Fill matches the ABOVE section background, revealing color below. -->
+  <path d="M0 0 L0 30 Q150 60 300 45 Q450 30 600 45 Q750 60 900 45 Q1050 30 1200 45 L1200 0 Z"
+        fill="#0D0D1A" fill-opacity="1"/>
+</svg>

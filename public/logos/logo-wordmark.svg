@@ -1,0 +1,103 @@
+<!-- Nova4AI — Constellation Wordmark (Concept C) -->
+<!-- "NOVA4AI" in Plus Jakarta Sans 800. The "4" is styled as geometric connector/node. -->
+<!-- Symbolism: The number 4 becomes infrastructure — it connects, it enables. -->
+<!-- Research basis: Kenzo Section 5, Concept C + Section 3 color spec. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+  <defs>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="fourGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="480" height="280" fill="#0D0D1A" rx="10"/>
+
+  <!-- === WORDMARK — Full color on dark === -->
+  <!-- "NOVA" in Indigo -->
+  <text x="40" y="105" font-family="'Plus Jakarta Sans', 'Space Grotesk', 'Arial Black', sans-serif"
+        font-size="72" font-weight="800" fill="#4F46E5" letter-spacing="-1">NOVA</text>
+
+  <!-- The "4" as geometric node connector — custom SVG shape replacing the text character -->
+  <!-- A bold "4" with horizontal crossbar extended and vertical drop as a node connection -->
+  <!-- Drawn as paths to give the "connector" feel -->
+  <g transform="translate(266, 34)">
+    <!-- Vertical left stroke of 4 -->
+    <line x1="8" y1="6" x2="8" y2="50" stroke="#06B6D4" stroke-width="10" stroke-linecap="round"/>
+    <!-- Diagonal top of 4 -->
+    <line x1="8" y1="50" x2="48" y2="6" stroke="#06B6D4" stroke-width="10" stroke-linecap="round"/>
+    <!-- Extended horizontal crossbar — the "connector" element -->
+    <line x1="0" y1="50" x2="56" y2="50" stroke="#22D3EE" stroke-width="10" stroke-linecap="round"/>
+    <!-- Vertical drop (right side of 4) -->
+    <line x1="48" y1="6" x2="48" y2="72" stroke="#06B6D4" stroke-width="10" stroke-linecap="round"/>
+    <!-- Node dots at connection points (constellation effect) -->
+    <circle cx="8" cy="6" r="6" fill="#22D3EE"/>
+    <circle cx="0" cy="50" r="4" fill="#06B6D4" fill-opacity="0.7"/>
+    <circle cx="56" cy="50" r="4" fill="#06B6D4" fill-opacity="0.7"/>
+    <circle cx="48" cy="72" r="6" fill="#22D3EE"/>
+    <!-- Subtle extended connector line suggesting network -->
+    <line x1="56" y1="50" x2="70" y2="50" stroke="#22D3EE" stroke-width="2" stroke-opacity="0.4" stroke-dasharray="3,3"/>
+  </g>
+
+  <!-- "AI" in Indigo — after the 4 -->
+  <text x="338" y="105" font-family="'Plus Jakarta Sans', 'Space Grotesk', 'Arial Black', sans-serif"
+        font-size="72" font-weight="800" fill="#4F46E5" letter-spacing="-1">AI</text>
+
+  <!-- Gradient accent line beneath wordmark -->
+  <rect x="40" y="118" width="400" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+  <!-- Tagline -->
+  <text x="40" y="148" font-family="Inter, sans-serif" font-size="14" font-weight="500"
+        fill="#64748B" letter-spacing="3.5">AI AUTOMATION AGENCY</text>
+
+  <!-- Separator dot -->
+  <circle cx="258" cy="143" r="2.5" fill="#06B6D4"/>
+
+  <!-- === LIGHT VERSION PREVIEW === -->
+  <rect x="40" y="178" width="185" height="70" rx="6" fill="#F8FAFC"/>
+  <text x="47" y="195" font-family="Inter, sans-serif" font-size="7" fill="#64748B" letter-spacing="1">LIGHT BACKGROUND</text>
+
+  <text x="52" y="232" font-family="'Plus Jakarta Sans', 'Space Grotesk', 'Arial Black', sans-serif"
+        font-size="30" font-weight="800" fill="#4F46E5" letter-spacing="-0.5">NOVA</text>
+  <g transform="translate(158, 208)">
+    <line x1="3" y1="3" x2="3" y2="20" stroke="#06B6D4" stroke-width="4" stroke-linecap="round"/>
+    <line x1="3" y1="20" x2="19" y2="3" stroke="#06B6D4" stroke-width="4" stroke-linecap="round"/>
+    <line x1="0" y1="20" x2="22" y2="20" stroke="#22D3EE" stroke-width="4" stroke-linecap="round"/>
+    <line x1="19" y1="3" x2="19" y2="30" stroke="#06B6D4" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="3" cy="3" r="3" fill="#22D3EE"/>
+    <circle cx="19" cy="30" r="3" fill="#22D3EE"/>
+  </g>
+  <text x="186" y="232" font-family="'Plus Jakarta Sans', 'Space Grotesk', 'Arial Black', sans-serif"
+        font-size="30" font-weight="800" fill="#4F46E5" letter-spacing="-0.5">AI</text>
+
+  <!-- === MARK ONLY — small square icon version === -->
+  <rect x="255" y="178" width="70" height="70" rx="12" fill="#4F46E5"/>
+  <text x="263" y="188" font-family="Inter, sans-serif" font-size="7" fill="rgba(255,255,255,0.4)" letter-spacing="0.5">ICON</text>
+  <g transform="translate(273, 196)">
+    <line x1="7" y1="4" x2="7" y2="22" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="7" y1="22" x2="25" y2="4" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="2" y1="22" x2="32" y2="22" stroke="#22D3EE" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="25" y1="4" x2="25" y2="36" stroke="white" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="7" cy="4" r="3.5" fill="#22D3EE"/>
+    <circle cx="25" cy="36" r="3.5" fill="#22D3EE"/>
+  </g>
+
+  <!-- === WORDMARK + ORBIT MARK companion === -->
+  <rect x="345" y="178" width="100" height="70" rx="6" fill="#0D0D1A" stroke="#1E1E3A" stroke-width="1"/>
+  <text x="395" y="193" font-family="Inter, sans-serif" font-size="7" fill="#64748B" text-anchor="middle" letter-spacing="0.5">WITH MARK</text>
+  <!-- Mini orbit mark -->
+  <circle cx="367" cy="227" r="8" fill="#4F46E5"/>
+  <circle cx="367" cy="227" r="8" fill="none" stroke="#22D3EE" stroke-width="0.5" stroke-opacity="0.3"/>
+  <circle cx="382" cy="227" r="3" fill="#06B6D4"/>
+  <circle cx="356" cy="218" r="2.5" fill="#22D3EE" fill-opacity="0.8"/>
+  <circle cx="369" cy="216" r="2" fill="#22D3EE" fill-opacity="0.6"/>
+  <ellipse cx="367" cy="227" rx="18" ry="6" fill="none" stroke="#22D3EE" stroke-width="0.75" stroke-opacity="0.3" stroke-dasharray="2,3"/>
+  <!-- Mini wordmark next to orbit -->
+  <text x="392" y="224" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="white">NOVA</text>
+  <text x="392" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#06B6D4">4AI</text>
+
+</svg>

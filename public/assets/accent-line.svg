@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 4" width="400" height="4">
+  <!-- Use as hr replacement or card top-border accent. Scale width freely. -->
+  <defs>
+    <linearGradient id="al1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="4" rx="2" fill="url(#al1)"/>
+</svg>
